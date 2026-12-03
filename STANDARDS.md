@@ -78,7 +78,7 @@ We react with our own robot, everywhere. Every robot is the white frame and blac
 | <img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/reactions/optbot-basketball.gif" height="44"> | `basketball` | Nailed it | `:optbot-basketball:` | `![basketball](https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/reactions/optbot-basketball.gif)` |
 | <img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/reactions/optbot-gym.gif" height="44"> | `gym` | Putting in the work | `:optbot-gym:` | `![gym](https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/reactions/optbot-gym.gif)` |
 
-**The GIF library** (one per profile picture, status robots for Slack, and Max's classics: 87 in all). In Slack: `:optbot-<name>:` (two renamed to avoid clashes: `:optbot-chef-hat:`, `:optbot-ball-spin:`). In markdown: `![name](https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/gifs/optbot-<name>.gif)`.
+**The GIF library** (one per profile picture, status robots for Slack, and Max's classics: 92 in all). In Slack: `:optbot-<name>:` (two renamed to avoid clashes: `:optbot-chef-hat:`, `:optbot-ball-spin:`). In markdown: `![name](https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/gifs/optbot-<name>.gif)`.
 
 **Faces**
 
