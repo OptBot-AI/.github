@@ -4,11 +4,11 @@
 
 <p align="center">
 <!-- optbot:gifs -->
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-golf-swing.gif" height="110" alt="golf-swing" title="golf-swing">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-gym.gif" height="110" alt="gym" title="gym">
 <img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-idea.gif" height="110" alt="idea" title="idea">
 <img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-basketball.gif" height="110" alt="basketball" title="basketball">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-dance.gif" height="110" alt="dance" title="dance">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-trophy.gif" height="110" alt="trophy" title="trophy">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-detective.gif" height="110" alt="detective" title="detective">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-launch.gif" height="110" alt="launch" title="launch">
 <!-- /optbot:gifs -->
 </p>
 
