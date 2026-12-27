@@ -4,10 +4,10 @@
 
 <p align="center">
 <!-- optbot:gifs -->
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-skate.gif" height="110" alt="skate" title="skate">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-ball-spin.gif" height="110" alt="ball-spin" title="ball-spin">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-grad.gif" height="110" alt="grad" title="grad">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-dance.gif" height="110" alt="dance" title="dance">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-tennis.gif" height="110" alt="tennis" title="tennis">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-hockey-celly.gif" height="110" alt="hockey-celly" title="hockey-celly">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-shades.gif" height="110" alt="shades" title="shades">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-trophy.gif" height="110" alt="trophy" title="trophy">
 <img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-chart.gif" height="110" alt="chart" title="chart">
 <!-- /optbot:gifs -->
 </p>
